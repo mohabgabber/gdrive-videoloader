@@ -84,3 +84,5 @@ Contributions are always welcome! If you have suggestions for improving the scri
 
 ## License
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+
+Fork-specific additions are licensed under [GPLv3](LICENSES/GPL-3.0-only.txt). See [copyright and license scope](COPYRIGHT.md).
